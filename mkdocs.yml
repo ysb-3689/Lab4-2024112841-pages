@@ -1,0 +1,19 @@
+site_name: Lab4 - 2024112841
+site_description: 开源软件开发实践 Lab4 静态文档
+site_url: https://ysb-3689.github.io/Lab4-2024112841-pages/
+repo_url: https://github.com/ysb-3689/Lab4-2024112841-pages
+repo_name: ysb-3689/Lab4-2024112841-pages
+
+theme:
+  name: material
+  language: zh
+
+nav:
+  - 首页: index.md
+  - 课程实践记录: research.md
+
+markdown_extensions:
+  - attr_list
+  - toc:
+      permalink: true
+
